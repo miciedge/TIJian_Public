@@ -4,7 +4,7 @@
 <h1 align="center">题鉴 · TiJian</h1>
 <p align="center">在鸿蒙手机和平板上刷考研数学真题，也能把自己的试卷带进题库。</p>
 <p align="center">
-  <strong><a href="https://github.com/miciedge/TIJian_Public/releases/download/v1.6.0/TiJian-1.6.0.hap">下载 TiJian-1.6.0.hap</a></strong>　 · 　<a href="https://github.com/miciedge/TIJian_Public/releases/latest">最新版本</a>　 · 　<a href="https://github.com/miciedge/TIJian_Public/issues">反馈问题</a>
+  <strong><a href="https://github.com/miciedge/TIJian_Public/releases/download/v1.6.0/TiJian-1.6.0-unsigned.hap">下载 TiJian-1.6.0-unsigned.hap</a></strong>　 · 　<a href="https://github.com/miciedge/TIJian_Public/releases/latest">最新版本</a>　 · 　<a href="https://github.com/miciedge/TIJian_Public/issues">反馈问题</a>
 </p>
 <p align="center">HarmonyOS 6.1 及以上　 · 　ARM64　 · 　未签名，需自行签名安装</p>
 
@@ -45,7 +45,7 @@
 <details>
 <summary>核对 v1.6.0 安装包</summary>
 
-文件名为 `TiJian-1.6.0.hap`，大小为 8,375,643 字节。请在签名前核对 SHA-256。
+文件名为 `TiJian-1.6.0-unsigned.hap`，大小为 8,375,643 字节。请在签名前核对 SHA-256。
 
 ```text
 1f9303671a03b7f9eaf4adf2a73eb76510bad04c3b1d0432dc034d2a315f5374
